@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda China</title>
+    <link rel="stylesheet" href="estiloschinos.css">
+</head>
+<body>
+    
+<div class="seccion" id="formularioPedido">
+    <h2>📋 Realiza tu pedido</h2>
+
+    <label>Nombre completo:</label>
+    <input type="text" id="nombreUsuario" placeholder="Escribe tu nombre">
+
+    <label>Dirección:</label>
+    <input type="text" id="direccionUsuario" placeholder="Tu dirección">
+
+    <label>Teléfono:</label>
+    <input type="text" id="telefonoUsuario" placeholder="Tu teléfono">
+
+    <button onclick="confirmarPedido()">Ordenar</button>
+</div>
+
+<div id="cuentaRegresivaCaja">
+    <p> Tu pedido llega en: <span id="tiempoRestante"></span></p>
+</div>
+
+
+<div id="ventanaConfirmacion" class="ventana">
+    <div class="contenido-ventana">
+        <h3> ¡Pedido confirmado!</h3>
+        <p>Tu pedido llegará el <strong>Martes 25 de Noviembre</strong></p>
+        <p>Llega en: <span id="cuentaRegresiva"></span></p>
+        <button onclick="cerrarVentana()">Cerrar</button>
+    </div>
+</div>
+    <div class="gatito-decorativo">
+    <img src="https://i.pinimg.com/736x/43/89/43/4389433d48d5ba4c77a34f01afb31538.jpg" alt="gatito decorativo">
+</div>
+    <h1>Tienda China </h1>
+    <p class="descripcion">Catálogo de nuestros productos, realiza tu pedido y ven a recogerlo directamente en nuestra tienda 🛒</p>
+
+    <div class="contenedor-botones" id="menuPrincipal">
+        <button class="btn-amarillo" onclick="mostrarSeccion('maquillaje')">Catálogo de Maquillaje</button>
+        <button class="btn-amarillo" onclick="mostrarSeccion('juguetes')"> Peluches y Juguetes</button>
+        <button class="btn-amarillo" onclick="mostrarSeccion('comida')"> Comida China</button>
+    </div>
+
+   
+    <div class="seccion" id="maquillaje">
+        <h2>Catálogo de Maquillaje</h2>
+        <div class="item" onclick="mostrarSeccion('labiales')"> Labiales</div>
+        <div class="item" onclick="mostrarSeccion('paletas')"> Paletas de sombras</div>
+        <div class="item" onclick="mostrarSeccion('mascaras')"> Máscaras de pestañas</div>
+    </div>
+
+    <div class="seccion" id="labiales">
+        <h2>Labiales</h2>
+        <div class="producto">
+            <img src="https://i.pinimg.com/736x/b4/72/0c/b4720ca858a4ea38b745dec8872cc1b5.jpg" alt="Labial rojo">
+            <p>Labial rojo clásico</p>
+            <strong>$45 MXN</strong>
+            <p class="stock">Stock: <span class="cantidad">3</span></p>
+<button class="boton-comprar">Comprar</button>
+        </div>
+        <div class="producto">
+            <img src="https://i.pinimg.com/736x/10/6e/fb/106efb4447a3ba53d2b90005dbe1ba82.jpg" alt="Labial rosa">
+            <p>Labial rosa mate</p>
+            <strong>$40 MXN</strong>
+            <p class="stock">Stock: <span class="cantidad">3</span></p>
+<button class="boton-comprar">Comprar</button>
+        </div>
+        <div class="producto">
+            <img src="https://i.pinimg.com/736x/af/72/e1/af72e1a5f17a4608c19a2664ba73e9eb.jpg" alt="Labial nude">
+            <p>Labial rojo con brillos</p>
+            <strong>$35 MXN</strong>
+            <p class="stock">Stock: <span class="cantidad">3</span></p>
+<button class="boton-comprar">Comprar</button>
+        </div>
+    </div>
+
+    <div class="seccion" id="paletas">
+        <h2>Paletas de Sombras</h2>
+        <div class="producto">
+            <img src="https://i.pinimg.com/736x/ba/36/86/ba3686bcef929a39091e7c2e18f0b460.jpg" alt="Paleta 1">
+            <p>Paleta de 12 tonos</p>
+            <strong>$80 MXN</strong>
+            <p class="stock">Stock: <span class="cantidad">3</span></p>
+<button class="boton-comprar">Comprar</button>
+        </div>
+        <div class="producto">
+            <img src="https://i.pinimg.com/736x/92/a6/ab/92a6ab4e8660d01cde18c20e5f34f295.jpg" alt="Paleta 2">
+            <p>Paleta de tonos cálidos</p>
+            <strong>$90 MXN</strong>
+            <p class="stock">Stock: <span class="cantidad">3</span></p>
+<button class="boton-comprar">Comprar</button>
+        </div>
+        <div class="producto">
+            <img src="https://i.pinimg.com/1200x/67/f1/e3/67f1e3e6769f8487e99267f63a26ffea.jpg" alt="Paleta 3">
+            <p>Paleta compacta pequeña</p>
+            <strong>$60 MXN</strong>
+            <p class="stock">Stock: <span class="cantidad">3</span></p>
+<button class="boton-comprar">Comprar</button>
+        </div>
+    </div>
+
+    <div class="seccion" id="mascaras">
+        <h2>Máscaras de Pestañas</h2>
+        <div class="producto">
+            <img src="https://i.pinimg.com/736x/41/41/a6/4141a6d910b1e1eeaa9145a2232c262b.jpg" alt="Máscara 1">
+            <p>Máscara voluminizadora</p>
+            <strong>$50 MXN</strong>
+            <p class="stock">Stock: <span class="cantidad">3</span></p>
+<button class="boton-comprar">Comprar</button>
+        </div>
+        <div class="producto">
+            <img src="https://i.pinimg.com/736x/6d/26/3b/6d263ba735bfe3aa4585d2fc22b4611c.jpg" alt="Máscara 2">
+            <p>Máscara larga duración</p>
+            <strong>$55 MXN</strong>
+            <p class="stock">Stock: <span class="cantidad">3</span></p>
+<button class="boton-comprar">Comprar</button>
+        </div>
+        <div class="producto">
+            <img src="https://i.pinimg.com/736x/88/49/e7/8849e7743d9ea0b1056cfb7ed66cb15b.jpg" alt="Máscara 3">
+            <p>Máscara impermeable</p>
+            <strong>$65 MXN</strong>
+            <p class="stock">Stock: <span class="cantidad">3</span></p>
+<button class="boton-comprar">Comprar</button>
+        </div>
+    </div>
+
+
+    <div class="seccion" id="juguetes">
+        <h2>Peluches y Juguetes Chafas</h2>
+        <div class="item" onclick="mostrarSeccion('squishy')">Squishy</div>
+        <div class="item" onclick="mostrarSeccion('peluchesChafas')">Peluches</div>
+        <div class="item" onclick="mostrarSeccion('llaveros')">Llaveros</div>
+    </div>
+
+    <div class="seccion" id="squishy">
+        <h2>Squishy</h2>
+        <div class="producto">
+            <img src="https://i.pinimg.com/736x/0d/7a/f1/0d7af1c0e5c402599fdfd945fcdf845f.jpg" alt="Squishy dumpling">
+            <p>Squishy de dumpling</p>
+            <strong>$70 MXN</strong>
+            <p class="stock">Stock: <span class="cantidad">3</span></p>
+<button class="boton-comprar">Comprar</button>
+        </div>
+        <div class="producto">
+            <img src="https://i.pinimg.com/1200x/5a/b9/79/5ab9793eacda968a7e785ef608c81a69.jpg" alt="Squishy fresa">
+            <p>Squishy de fresa</p>
+            <strong>$60 MXN</strong>
+            <p class="stock">Stock: <span class="cantidad">3</span></p>
+<button class="boton-comprar">Comprar</button>
+        </div>
+        <div class="producto">
+            <img src="https://i.pinimg.com/736x/7c/88/2e/7c882e3add145eee70070fe685f57d95.jpg" alt="Squishy butter">
+            <p>Squishy de butter</p>
+            <strong>$55 MXN</strong>
+            <p class="stock">Stock: <span class="cantidad">3</span></p>
+<button class="boton-comprar">Comprar</button>
+        </div>
+    </div>
+
+    <div class="seccion" id="peluchesChafas">
+        <h2>Peluches chafas</h2>
+        <div class="producto">
+            <img src="https://i.pinimg.com/736x/59/bd/4e/59bd4e05be4dbd021c59010e78fe5bd6.jpg" alt="Sñoopy">
+            <p>Sñoopy</p>
+            <strong>$129 MXN</strong>
+            <p class="stock">Stock: <span class="cantidad">3</span></p>
+<button class="boton-comprar">Comprar</button>
+        </div>
+        <div class="producto">
+            <img src="https://i.pinimg.com/736x/72/bc/93/72bc937b23c657975fd9b51bd0cb0422.jpg" alt="Chiwaka">
+            <p>Peluche de gato azul</p>
+            <strong>$199 MXN</strong>
+            <p class="stock">Stock: <span class="cantidad">3</span></p>
+<button class="boton-comprar">Comprar</button>
+        </div>
+        <div class="producto">
+            <img src="https://i.pinimg.com/736x/2a/3d/29/2a3d2965b1fb126f4370b2893cf8745c.jpg" alt="Pocacho">
+            <p>Pocacho</p>
+            <strong>$159 MXN</strong>
+            <p class="stock">Stock: <span class="cantidad">3</span></p>
+<button class="boton-comprar">Comprar</button>
+        </div>
+    </div>
+
+    <div class="seccion" id="llaveros">
+        <h2>Llaveros</h2>
+        <div class="producto">
+            <img src="https://i.pinimg.com/736x/c8/c1/65/c8c165236367706145fa71f63028ed70.jpg" alt="Llavero 1">
+            <p>Llavero de cosa rara</p>
+            <strong>$59 MXN</strong>
+            <p class="stock">Stock: <span class="cantidad">3</span></p>
+<button class="boton-comprar">Comprar</button>
+        </div>
+        <div class="producto">
+            <img src="https://i.pinimg.com/1200x/36/54/74/365474bc36258603ffe5ac9633ff78e5.jpg" alt="Llavero 2">
+            <p>Llavero de Hachiwaka</p>
+            <strong>$67 MXN</strong>
+            <p class="stock">Stock: <span class="cantidad">3</span></p>
+<button class="boton-comprar">Comprar</button>
+        </div>
+        <div class="producto">
+            <img src="https://i.pinimg.com/736x/12/4c/60/124c60d707355a1c711d51687f8c3cdd.jpg" alt="Llavero 3">
+            <p>Llavero de Furby</p>
+            <strong>$69 MXN</strong>
+            <p class="stock">Stock: <span class="cantidad">3</span></p>
+<button class="boton-comprar">Comprar</button>
+        </div>
+    </div>
+
+
+    <div class="seccion" id="comida">
+        <h2>🍜 Comida China</h2>
+        <div class="item" onclick="mostrarSeccion('fideos')">Fideos instantáneos</div>
+        <div class="item" onclick="mostrarSeccion('dulces')"> Dulces y galletas</div>
+        <div class="item" onclick="mostrarSeccion('tes')"> Tés</div>
+    </div>
+
+    <div class="seccion" id="fideos">
+        <h2>Fideos Instantáneos</h2>
+        <div class="producto">
+            <img src="https://i.pinimg.com/736x/ec/50/4e/ec504e3ce2d8f31faa04bee17e0a0773.jpg" alt="Fideos picantes">
+            <p>Fideos picantes</p>
+            <strong>$79 MXN</strong>
+            <p class="stock">Stock: <span class="cantidad">3</span></p>
+<button class="boton-comprar">Comprar</button>
+        </div>
+        <div class="producto">
+            <img src="https://i.pinimg.com/736x/c8/41/c3/c841c31cd32b28d8344b0d046c0ffa85.jpg" alt="Fideos de pollo">
+            <p>Fideos de pollo</p>
+            <strong>$69 MXN</strong>
+            <p class="stock">Stock: <span class="cantidad">3</span></p>
+<button class="boton-comprar">Comprar</button>
+        </div>
+        <div class="producto">
+            <img src="https://i.pinimg.com/736x/f6/6e/8f/f66e8f59a048f877f09118da8b430a04.jpg" alt="Fideos mariscos">
+            <p>Fideos de mariscos</p>
+            <strong>$39 MXN</strong>
+            <p class="stock">Stock: <span class="cantidad">3</span></p>
+<button class="boton-comprar">Comprar</button>
+        </div>
+    </div>
+
+    <div class="seccion" id="dulces">
+        <h2>Dulces y Galletas</h2>
+        <div class="producto">
+            <img src="https://i.pinimg.com/1200x/2f/79/1a/2f791ae56070724d5dc72e2f500c2b45.jpg" alt="Galleta fortuna">
+            <p>Galleta de palo de chocolate</p>
+            <strong>$29 MXN</strong>
+            <p class="stock">Stock: <span class="cantidad">3</span></p>
+<button class="boton-comprar">Comprar</button>
+        </div>
+        <div class="producto">
+            <img src="https://i.pinimg.com/736x/51/7a/0b/517a0b4bd49b662ade62d858693f31c6.jpg" alt="Gomitas">
+            <p>Gomitas de fruta</p>
+            <strong>$25 MXN</strong>
+            <p class="stock">Stock: <span class="cantidad">3</span></p>
+<button class="boton-comprar">Comprar</button>
+        </div>
+        <div class="producto">
+            <img src="https://i.pinimg.com/1200x/cc/47/82/cc478235ef97ae5c305c9e03e71fdd2f.jpg" alt="Dulce suave">
+            <p>Galletas oreo sakura matcha</p>
+            <strong>$99 MXN</strong>
+            <p class="stock">Stock: <span class="cantidad">3</span></p>
+<button class="boton-comprar">Comprar</button>
+        </div>
+    </div>
+
+    <div class="seccion" id="tes">
+        <h2>Tés</h2>
+        <div class="producto">
+            <img src="https://i.pinimg.com/736x/7f/a4/91/7fa49181d3e8edb3d240bea17a0bcfb6.jpg" alt="Té verde">
+            <p>Té verde</p>
+            <strong>$55 MXN</strong>
+            <p class="stock">Stock: <span class="cantidad">3</span></p>
+<button class="boton-comprar">Comprar</button>
+        </div>
+        <div class="producto">
+            <img src="https://i.pinimg.com/1200x/9d/51/df/9d51df2894ea3f02172c6c026683f877.jpg" alt="Té rojo">
+            <p>Té rojo</p>
+            <strong>$49 MXN</strong>
+            <p class="stock">Stock: <span class="cantidad">3</span></p>
+<button class="boton-comprar">Comprar</button>
+        </div>
+        <div class="producto">
+            <img src="https://i.pinimg.com/736x/54/d5/6d/54d56d301d48e3f9d05b5bb9d6b74790.jpg" alt="Té de jazmín">
+            <p>Té de jazmín</p>
+            <strong>$30 MXN</strong>
+            <p class="stock">Stock: <span class="cantidad">3</span></p>
+<button class="boton-comprar">Comprar</button>
+        </div>
+    </div>
+
+    <div class="botones-navegacion">
+        <button onclick="regresar()">⬅ Regresar</button>
+    </div>
+
+    <script src="codigochino.js"></script>
+</body>
+</html>
